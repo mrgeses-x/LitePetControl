@@ -1,0 +1,24 @@
+# ============================================
+# LiteControlPets Configuration
+# ============================================
+
+# Legacy Ocelot taming (pre-1.14 behavior)
+# When true: right-click an untamed adult Ocelot with raw fish to tame it.
+legacy-ocelot-taming: false
+
+# Quick GUI access for your own pets
+# Shift + double right-click on a pet to open its management menu.
+quick-gui-shift-click: true
+
+# Revival item settings
+revive-item-material: NETHER_STAR
+revive-item-amount: 1
+revive-item-require-mainhand: true
+
+# Pet healing cost (XP points per 1 HP healed)
+heal-cost-xp: 100
+
+# Debug logging (advanced troubleshooting)
+debug: false
+
+# End of configuration

@@ -1,0 +1,29 @@
+# Basic plugin information
+name: LiteControlPets
+version: 1.2.0
+main: dev.gambdexter87.litecontrolpets.LiteControlPets
+api-version: 1.17
+authors: [GambDexter87]
+description: Simple and effective pet management for your server.
+namespace: dev.gambdexter87.litecontrolpets
+commands:
+  pets:
+    description: Open your pet management menu or reload settings.
+    usage: /<command> [reload]
+    permission: litecontrolpets.use
+    aliases: [pet, mypets, ep]
+  petadmin:
+    description: Admin access to another player's pets.
+    usage: /<command> <player>
+    permission: litecontrolpets.admin
+    aliases: [petsadmin, epadmin]
+permissions:
+  litecontrolpets.use:
+    description: Allows using the /pets command.
+    default: true
+  litecontrolpets.reload:
+    description: Allows reloading the plugin configuration.
+    default: op
+  litecontrolpets.admin:
+    description: Full administrative access.
+    default: op

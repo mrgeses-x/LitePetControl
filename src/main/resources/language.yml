@@ -1,0 +1,745 @@
+command:
+  only_players:
+    - "&c✖ &7This command can only be used by players."
+  no_permission:
+    - "&c✖ &7You don't have permission to do that."
+  petadmin_usage:
+    - "&c✖ &7Usage: /petadmin <player>"
+  petadmin_not_found:
+    - "&c✖ &7Player '&e%player%&7' not found."
+  reload_no_perm:
+    - "&c✖ &7You cannot reload the plugin."
+  no_permission_msg: "&c✖ &7Access denied."
+  invalid_usage: "&c✖ &7Invalid command usage."
+  gui_player_only: "&c✖ &7Only players can open the pet GUI. Use '/%label% reload' to reload."
+  reload_start: "&e⚠ &7Reloading LiteControlPets configuration..."
+  reload_success: "&a✔ &7Configuration reloaded successfully."
+  reload_data_notice: "&7(Pet data is stored separately in JSON files and was not reloaded.)"
+  reload_error: "&c✖ &7Error during reload. Check server logs."
+  reload_task_restarted: "&bℹ &7Pet targeting task restarted."
+  station_invalid_radius:
+    - "&c✖ &7Invalid radius value."
+  event_ride_denied:
+    - "&c✖ &7You are not allowed to ride this pet."
+  station_success:
+    - "&a✔ &7Stationed &b%count% &7pets at your location (radius &b%radius%&7)."
+  sit_success:
+    - "&a✔ &7Made &b%count% &7pets sit."
+  unstation_success:
+    - "&a✔ &7Released &b%count% &7pets from station."
+  target_usage:
+    - "&c✖ &7Usage: /pet target <player|mob>"
+  target_locked:
+    - "&a✔ &7Target locked: &b%target%"
+  target_none:
+    - "&c✖ &7No entity in sight."
+  target_player_not_found:
+    - "&c✖ &7Player not online or doesn't exist."
+  target_success:
+    - "&a✔ &7Ordered &b%count% &7pets to attack target."
+  untarget_success:
+    - "&a✔ &7Cleared targets for &b%count% &7pets."
+gui:
+  dead_removed:
+    - "&e⚠ &7Removed dead pet record for &b%pet%&7."
+  batch_no_selection:
+    - "&c✖ &7No pets selected."
+  batch_no_dead:
+    - "&bℹ &7No dead pets of this type."
+  batch_remove_dead_success:
+    - "&a✔ &7Removed &b%count% &7dead pet record(s)."
+  scan_not_owner:
+    - "&c✖ &7Scan works only for your own pets."
+  scan_start:
+    - "&bℹ &7Scanning nearby chunks for your unregistered pets..."
+  scan_success:
+    - "&a✔ &7Found and registered &b%count% &7new pet(s)."
+  scan_none:
+    - "&bℹ &7Scan complete – no new pets found."
+  store_fail:
+    - "&c✖ &7Cannot store this pet."
+  store_success:
+    - "&a✔ &b%pet% &7stored."
+  withdraw_fail:
+    - "&c✖ &7This pet is not stored."
+  withdraw_success:
+    - "&a✔ &b%pet% &7withdrawn!"
+  withdraw_not_stored:
+    - "&e⚠ &b%pet% &7is not in storage."
+  favorite_added:
+    - "&6★ &7Marked &b%pet% &7as favorite."
+  favorite_removed:
+    - "&6☆ &7Removed &b%pet% &7from favorites."
+  selection_lost:
+    - "&c✖ &7Pet selection lost. Please restart."
+  batch_mode_set:
+    - "&a✔ &7Set &b%count% &7pet(s) to &e%mode%&7 mode."
+  batch_no_babies:
+    - "&c✖ &7No baby pets in selection."
+  batch_growth_paused:
+    - "&a✔ &7Paused growth for &b%count% &7baby pet(s)."
+  batch_growth_resumed:
+    - "&a✔ &7Resumed growth for &b%count% &7baby pet(s)."
+  batch_favorite_marked:
+    - "&a✔ &7Marked &b%count% &7pet(s) as favorites."
+  batch_favorite_unmarked:
+    - "&a✔ &7Unmarked &b%count% &7pet(s) as favorites."
+  batch_summoned:
+    - "&a✔ &7Summoned &b%count% &7pet(s)."
+  batch_calmed:
+    - "&a✔ &7Calmed &b%count% &7pet(s)."
+  batch_sit:
+    - "&a✔ &b%count% &7pet(s) are now sitting."
+  batch_stand:
+    - "&a✔ &b%count% &7pet(s) are now standing."
+  batch_freed:
+    - "&e⚠ &7You permanently freed &b%count% &7pet(s)."
+  batch_friendly_prompt:
+    - "&6✉ &7Type the name of the player to add as trusted for &bALL &7selected pets."
+    - "&7(Type 'cancel' to abort)"
+  batch_friendly_removed:
+    - "&a✔ &7Removed &b%player% &7from &b%count% &7pet(s)' trust list."
+  transfer_batch_sender:
+    - "&a✔ &7Transferred &b%count% &7pet(s) to &e%target%&7."
+  transfer_batch_receiver:
+    - "&6✦ &7You received &b%count% &7pet(s) from &e%sender%&7."
+  batch_protection_enabled:
+    - "&a✔ &7Mutual protection enabled for &b%count% &7pet(s)."
+  batch_protection_disabled:
+    - "&a✔ &7Mutual protection disabled for &b%count% &7pet(s)."
+  mode_set:
+    - "&a✔ &b%pet%&7's mode set to &e%mode%&7."
+  growth_paused:
+    - "&a✔ &b%pet%&7's growth paused."
+  growth_resumed:
+    - "&a✔ &b%pet%&7's growth resumed."
+  station_updated:
+    - "&bℹ &7Station location updated."
+  summon_success:
+    - "&a✔ &7Summoned &b%pet%&7."
+  pet_not_found:
+    - "&c✖ &7Could not find &b%pet%&7."
+  freed:
+    - "&e⚠ &7You have freed &b%pet%&7."
+  rename_reset:
+    - "&bℹ &7Reset name from &b%old% &7to &b%new%&7."
+  rename_prompt:
+    - "&6✉ &7Enter a new name for &b%pet% &7in chat."
+    - "&7Allowed: A-Z, a-z, 0-9, _, -"
+    - "&7(Type 'cancel' to abort)"
+  transfer_offline:
+    - "&c✖ &7That player is not online."
+  transfer_sender:
+    - "&a✔ &b%pet% &7transferred to &e%target%&7."
+  transfer_receiver:
+    - "&6✦ &7You received &b%pet% &7from &e%sender%&7."
+  sit_toggled:
+    - "&a✔ &b%pet% &7is now %state%."
+  calm_success:
+    - "&a✔ &b%pet% &7calmed."
+  friendly_prompt:
+    - "&6✉ &7Type the name of the player to add as trusted for &b%pet%&7."
+    - "&7(Type 'cancel' to abort)"
+  friendly_removed:
+    - "&a✔ &7Removed &b%player% &7from &b%pet%&7's trust list."
+  icon_reset:
+    - "&bℹ &7Reset display icon for &b%pet%&7."
+  icon_no_item:
+    - "&c✖ &7Hold an item in your main hand to set as icon."
+  icon_updated:
+    - "&a✔ &7Updated display icon for &b%pet%&7."
+  revive_not_dead:
+    - "&c✖ &7This pet is not dead."
+  revive_no_star:
+    - "&c✖ &7You need a Nether Star in your main hand to revive this pet."
+  revive_success:
+    - ""
+    - "&6✦ &dREVIVAL COMPLETE &6✦"
+    - "&b%pet% &ahas returned to life!"
+    - ""
+  remove_permanent:
+    - "&e⚠ &7You permanently deleted &b%pet%&7."
+  color_reset:
+    - "&e⚠ &7Reset name color for &b%pet%&7."
+  color_invalid:
+    - "&c✖ &7Invalid color selection."
+  color_updated:
+    - "&a✔ &7Name color for &b%pet% &7set to &e%color%&7."
+  pet_data_error:
+    - "&c✖ &7Pet data error."
+  protection_enabled:
+    - "&a✔ &7Mutual protection enabled for &b%pet%&7."
+  protection_disabled:
+    - "&e⚠ &7Mutual protection disabled for &b%pet%&7."
+  station_radius:
+    - "&a✔ &7Station radius set to &b%radius%m"
+  station_targets:
+    - "&a✔ &7Station targets: &b%targets%"
+  station_active:
+    - ""
+    - "&a✔ &b%pet% &ais now stationed here."
+    - "&7It will guard this area according to your settings."
+    - ""
+  station_inactive:
+    - "&e✖ &b%pet% &eis no longer stationed."
+  target_cleared:
+    - "&e⚠ &7Cleared target for &b%pet%&7."
+  creeper_behavior_updated:
+    - "&a✔ &b%pet%&7's creeper behavior set to &e%behavior%&7."
+  target_selection_mode:
+    - "&6=== Target Selection Mode ==="
+    - "&eLeft-Click &fan entity to set as target."
+    - "&eRight-Click &fanywhere to cancel."
+  target_prompt:
+    - "&6✉ &7Type the name of the player you want &b%pet% &7to target."
+    - "&7(Type 'cancel' to abort)"
+  heal_not_loaded:
+    - "&c✖ &7Pet is not loaded. Cannot heal."
+  heal_full:
+    - "&a✔ &b%pet% &7is already at full health."
+  heal_no_xp:
+    - "&c✖ &7Not enough XP! Need &b%needed% XP&7, you have &f%current% XP&7."
+  heal_success_full:
+    - "&a✔ &b%pet% &7fully healed for &b%xp% XP&7."
+  heal_success_single:
+    - "&a✔ &b%pet% &7healed 1 HP (&b%cost% XP&7)."
+  batch_targets_cleared:
+    - "&a✔ &7Cleared targets for &b%count% &7pet(s)."
+  batch_heal_already_full:
+    - "&a✔ &7All selected pets are already healthy."
+  batch_heal_success:
+    - "&a✔ &7Healed &b%count% &7pet(s) for &b%cost% XP&7."
+  batch_active_targets: "&7Some pets have active targets."
+  batch_all_active_targets: "&7All pets have active targets."
+  batch_common_target: "&7Common target: &c%target%"
+  store_already:
+    - "&e⚠ &b%pet% &7is already stored."
+  store_nearby_only: "&cPet must be nearby (loaded) to store it."
+  not_dead: "&cThis pet is not dead."
+  need_nether_star: "&cYou need %amount% %item% %hand%to revive this pet."
+  sitting_state: "sitting"
+  standing_state: "standing"
+  store_success_prompt:
+    - "&6✦ &7Stored &b%pet%&6. Use &f/pet withdraw &6to retrieve."
+  chat_input_timeout: "&7[LiteControlPets] Chat input timed out after 10 minutes."
+  teleport_warn_distance: "&e⚠ This pet is hunting a target %distance% blocks away. Teleporting will take it far from its target."
+  teleport_warn_confirm: "&eClick teleport again to confirm."
+event:
+  death:
+    - ""
+    - "&c☠ &4YOUR PET &l%pet% &4HAS DIED!"
+    - "&7Location: &f%location%"
+    - "&7Use the pet menu to manage or revive it."
+    - ""
+  target_locked:
+    - "&a✔ &7Target set for &b%pet%&7: &c%target%"
+  target_neutralized:
+    - "&a✔ &b%pet%&7's target neutralized."
+  target_neutralized_return:
+    - "&a✔ &b%pet%&7: target &c%target% &7neutralized. Returning."
+  target_timeout:
+    - "&e⚠ &b%pet%&7's target &c%target% &7lost (timeout). Returning."
+  batch_target_locked:
+    - "&a✔ &7Target locked for &b%count% &7pet(s): &c%target%"
+  hp_danger:
+    - "&4☠ &cDANGER: &b%pet% &cNEAR DEATH (<5% HP)"
+  hp_critical:
+    - "&c⚠ &6CRITICAL: &b%pet% &6very low health (<10% HP)"
+  hp_warning:
+    - "&e⚠ &7Warning: &b%pet% &7below 25% health."
+  ghast_placed_tracking: "&aIncubator active! Keep the Dried Ghast waterlogged for about 20 minutes."
+  ghastling_hatched: "&d&lYour Happy Ghast has hatched!"
+  target_selection_cancelled:
+    - "&bℹ &7Target selection cancelled."
+  target_selection_invalid:
+    - "&c✖ &7Invalid target. Must be a Player, Monster, or Animal."
+  target_selection_none:
+    - "&c✖ &7No valid target in sight."
+chat:
+  rename_cancel:
+    - "&bℹ &7Rename cancelled."
+  rename_error:
+    - "&c✖ &7Pet no longer exists."
+  rename_success:
+    - "&a✔ &b%old% &7→ &b%new%"
+  rename_invalid:
+    - "&c✖ &7Invalid name characters. Cancelled."
+  friendly_cancel:
+    - "&bℹ &7Adding trusted player cancelled."
+  data_lost:
+    - "&c✖ &7Pet data lost."
+  player_not_found:
+    - "&c✖ &7Player '&e%player%&7' not found."
+  try_again:
+    - "&6✉ &7Please try again, or type 'cancel'."
+  friendly_owner:
+    - "&bℹ &7The owner is always trusted."
+  friendly_already:
+    - "&bℹ &b%player% &7is already on the trust list."
+  friendly_success:
+    - "&a✔ &b%player% &7added to &b%pet%&7's trust list."
+  friendly_batch_success:
+    - "&a✔ &b%player% &7added to &b%count% &7pet(s)' trust lists."
+  target_selection_cancelled:
+    - "&e⚠ &7Target selection cancelled."
+  target_cancel:
+    - "&bℹ &7Target setting cancelled."
+  target_set:
+    - "&a✔ &b%pet%&7's target set to &b%target%&7."
+menus:
+  clear_target: "&eClear Target"
+  set_target: "&cSet Active Target"
+  target_current: "&7Current: &f%target%"
+  target_click_lore:
+    - ""
+    - "&eLeft-Click: &7Target entity in sight"
+    - "&eRight-Click: &7Type player name"
+  target_none: "None"
+  unloaded_unknown: "&7Unloaded/Unknown"
+  main_title: "&3Your Pets"
+  pet_title: "&3Manage: &b%name%"
+  pet_title_prefix: "&3Manage: &b%pet%"
+  dead_pet_name: "&c[DEAD] %name%"
+  dead_pet_lore:
+    - "&4This pet has died."
+    - "&7Revive it with %amount% %item%"
+    - "&7or remove it permanently."
+  no_pets_name: "&cNo Pets"
+  no_pets_lore:
+    - "&7Tame some wolves or cats!"
+  scan_button_name: "&bScan for My Pets"
+  scan_button_lore:
+    - "&7Scans nearby chunks for your unregistered pets."
+    - ""
+    - "&eClick to scan."
+  page_count_name: "&bPage %page% / %total%"
+  page_count_lore:
+    - "&7Total pets: %count%"
+  batch_button_name: "&6Batch Actions"
+  batch_button_lore:
+    - "&7Manage multiple pets at once."
+  prev_page: "&aPrevious Page"
+  next_page: "&aNext Page"
+  back_to_list: "&eBack to List"
+  back_pet: "&eBack to Pet"
+  back: "&eBack"
+  heal_pet: "&aHeal Pet"
+  heal_lore:
+    - "&cHealth: &f%health% / %max_health%"
+    - ""
+    - "&7Cost: &b%cost% XP &7per HP"
+    - ""
+    - "&eLeft-Click: &7Heal 1 HP"
+    - "&eShift-Click: &7Full Heal (&b%cost% XP&7)"
+  store_pet: "&6Store Pet"
+  store_lore:
+    - "&7Removes and stores this pet."
+    - "&7Use &f/pet withdraw &7to retrieve."
+    - ""
+    - "&eClick to store."
+  withdraw_pet: "&aWithdraw Pet"
+  withdraw_lore:
+    - "&7Summons your stored pet."
+    - ""
+    - "&eClick to withdraw."
+  free_pet: "&cFree This Pet"
+  free_pet_lore:
+    - "&cPermanently release this pet."
+    - "&4⚠ This cannot be undone."
+  revive_pet: "&aRevive Pet"
+  revive_pet_lore:
+    - "&7Revive with %amount% %item%."
+  remove_pet: "&cRemove Pet"
+  remove_pet_lore:
+    - "&7Permanently delete this pet record."
+  rename_pet: "&aRename Pet"
+  rename_pet_lore:
+    - "&7Left-click: Rename via chat."
+    - "&7Shift-click: Reset to default name."
+  teleport_pet: "&dTeleport to You"
+  teleport_pet_lore:
+    - "&7Summon this pet to your location."
+  calm_pet: "&bCalm Pet"
+  calm_pet_lore:
+    - "&7Clears current target and resets anger."
+  transfer_pet: "&6Transfer Pet"
+  transfer_pet_lore:
+    - "&7Give this pet to another player."
+    - "&e⚠ Permanent."
+  confirm_free_single_title: "&4Confirm Free: %name%"
+  free_info_single_name: "&eFree %name%"
+  free_info_single_lore:
+    - "&4⚠ WARNING ⚠"
+    - "&cThis action is permanent!"
+    - "&cThe pet will be freed."
+  cancel_free: "&aCancel"
+  cancel_free_single_lore:
+    - "&7Keep this pet."
+  confirm_free_single_btn_lore:
+    - "&cClick to permanently free this pet"
+    - "&4Cannot be undone!"
+  transfer_single_title: "&3Transfer: &b%pet%"
+  transfer_single_player_lore:
+    - "&7Click to transfer this pet"
+    - "&7to %player%"
+    - ""
+    - "&e⚠ Permanent."
+  customize_title: "&3Customize: %name%"
+  customize_title_short: "&3Customize Pet"
+  customize_header_lore:
+    - "&7Select an option below."
+  set_display_icon: "&bSet Display Icon"
+  set_display_icon_lore:
+    - "&7Left-click: Use item in main hand"
+    - "&7as this pet's icon."
+    - "&7Shift-click: Reset to default."
+  edit_name_color: "&bEdit Name Color"
+  edit_name_color_lore:
+    - "&7Left-click: Pick a color"
+    - "&7Shift-click: Reset to default."
+  pick_color_title: "&3Pick a Color for %name%"
+  pick_color_short: "&3Pick Color"
+  pick_color_lore:
+    - "&7Click to set this name color."
+  friendly_title: "&3Trusted Players: %name%"
+  friendly_title_prefix: "&3Trusted Players: &b%pet%"
+  manage_friendly: "&aManage Trusted Players"
+  manage_friendly_lore:
+    - "&7Manage common trusted players."
+  manage_friendly_lore_single:
+    - "&7Players this pet will never attack."
+  add_friendly: "&aAdd Trusted Player"
+  add_friendly_lore:
+    - "&7Adds a player to &bALL &7selected pets."
+  add_friendly_lore_single:
+    - "&7Adds a player to this pet."
+  remove_friendly_lore:
+    - "&cClick to remove"
+  station_here: "&aStation Here"
+  modify_station: "&eModify Station"
+  station_active: "&2▶ &aActive"
+  station_inactive: "&cInactive"
+  station_settings: "&eSettings:"
+  station_radius: "&7  Radius: &f%radius% &7(Shift-Click)"
+  station_targets: "&7  Targets: &f%targets% &7(Right-Click)"
+  station_click_lore:
+    - ""
+    - "&eLeft-Click: &7%action%"
+    - "&eRight-Click: &7Cycle target mode"
+    - "&eShift-Click: &7Cycle radius (5-25m)"
+  unstation_action: "Unstation"
+  station_action: "Station Here"
+  header_lore_alive:
+    - "&cHealth: &f%health% / %max_health%"
+  header_lore_dead_state:
+    - "&7Health: Unknown (unloaded)"
+  header_protection: "&7Protection: %status%"
+  protection_status: "&7Status: %status%"
+  protection_desc:
+    - "&7When enabled, players cannot damage"
+    - "&7this pet, and it won't attack players"
+    - "&7even when aggressive."
+  header_friendly_count: "&a%count% Trusted Player%s%"
+  header_baby: "&dBaby"
+  header_breed_cooldown: "&e⏳ Breed cooldown: &f%time%"
+  header_instructions:
+    - ""
+    - "&eLeft-click: Customize"
+    - "&eRight-click: Toggle favorite"
+  pet_item_lore_basic:
+    - "&7Type: &f%type%"
+  pet_item_lore_variant:
+    - "&7Variant: &b%variant%"
+  pet_item_lore_mode:
+    - "&7Mode: &f%mode%"
+  pet_item_lore_health:
+    - "&cHealth: &f%health% / %max_health%"
+  pet_item_lore_health_unknown:
+    - "&7Health: Unknown (unloaded)"
+  pet_item_lore_protection:
+    - "&7Protection: %status%"
+  pet_item_lore_friendly:
+    - "&a%count% Trusted Player%s%"
+  pet_item_lore_managed:
+    - "&a%count% Trusted Rider%s%"
+  pet_item_lore_baby:
+    - "&dBaby"
+  pet_item_lore_breed_cooldown:
+    - "&e⏳ Breed cooldown: &f%time%"
+  pet_item_lore_station:
+    - ""
+    - "&e⚑ STATIONED"
+    - "&7  Location: &f%x%, %y%, %z%"
+    - "&7  Radius: &f%radius%m"
+    - "&7  Targets: &f%target_types%"
+  pet_item_lore_target:
+    - ""
+    - "&c⚔ HUNTING"
+    - "&7  Target: &c%target%"
+  pet_item_lore_footer:
+    - ""
+    - "&eClick to manage."
+  dead_pet_item_name: "&c[DEAD] %name%"
+  dead_pet_item_lore:
+    - "&4This pet is dead."
+    - "&7Click for revival or removal."
+  stored_pet_item_name: "&6[STORED] &f%name%"
+  stored_pet_item_lore:
+    - "&7Type: &f%type%"
+    - "&eIn storage."
+    - "&7Use /pet withdraw to retrieve."
+  batch_title: "&3Manage %count% Pets"
+  batch_type_title: "&3Batch: Select Type"
+  batch_select_title: "&3Select %type%%s%"
+  managing_header: "&e&lManaging %count% Pets"
+  managing_header_lore:
+    - "&7Selected: &f%count% pets"
+    - ""
+    - "&6Click to toggle favorites"
+  type_lore:
+    - "&7You have %count% of this type."
+    - ""
+    - "&aClick to select."
+  pet_selection_lore:
+    - "&7Status: %status%"
+    - ""
+    - "&eClick to toggle."
+  next_step: "&a&lNext Step"
+  next_step_lore:
+    - "&7Selection: &e%count% pets"
+    - "&7Status: %status%"
+    - ""
+    - "&eClick to proceed."
+  next_step_error: "&cSelect at least one pet!"
+  next_step_success: "&aClick to manage."
+  status_selected: "&a[SELECTED]"
+  status_not_selected: "&7[NOT SELECTED]"
+  select_all: "&aSelect All"
+  select_none: "&cSelect None"
+  remove_all_dead: "&4Remove All Dead Pets"
+  back_batch: "&eBack to Batch"
+  back_selection: "&eBack to Selection"
+  back_type: "&eBack to Types"
+  back_main: "&eBack to Main"
+  set_passive: "Set Passive"
+  set_neutral: "Set Neutral"
+  set_aggressive: "Set Aggressive"
+  make_stand: "&aMake Stand"
+  make_sit: "&eMake Sit"
+  sit_status_lore:
+    - "&7Current: %status%"
+  teleport_pets: "&dTeleport to You"
+  teleport_pets_lore:
+    - "&7Summon all selected pets."
+  calm_pets: "&bCalm Pets"
+  calm_pets_lore:
+    - "&7Clears targets for all selected pets."
+  enable_protection: "&aEnable Protection"
+  disable_protection: "&eDisable Protection"
+  batch_heal_title: "&aBatch Heal"
+  batch_heal_lore:
+    - "&7Heal selected pets."
+    - ""
+    - "&7Cost: &b%cost% XP &7per 1 HP"
+    - ""
+    - "&eLeft-Click: &71 HP"
+    - "&eShift-Click: &7Full heal"
+  batch_clear_targets_action: "&eLeft-Click to &cCLEAR &etargets"
+  batch_set_targets_action: "&eRight-Click to set &aNEW &etarget"
+  protection_lore:
+    - "&7Current: %status%"
+    - ""
+    - "&7Players cannot damage these pets,"
+    - "&7and they will not attack players."
+  transfer_pets: "&6Transfer Pets"
+  transfer_pets_lore:
+    - "&7Give selected pets to another player"
+    - "&e⚠ Permanent."
+  free_selected: "&cFree Selected Pets"
+  free_selected_lore:
+    - "&4&lWARNING:"
+    - "&cThis is permanent."
+  confirm_free_title: "&4Confirm Free: %count% Pets"
+  free_info_name: "&eFree %count% Pets"
+  free_info_lore:
+    - "&4⚠ WARNING ⚠"
+    - "&cThis action is permanent!"
+  cancel_free_lore:
+    - "&7Keep your pets"
+  confirm_free_btn: "&4Confirm Free"
+  confirm_free_btn_lore:
+    - "&cClick to permanently free"
+  batch_friendly_title: "&3Batch Trust: %count% Pets"
+  transfer_title: "&3Transfer %count% Pets"
+  transfer_player_lore:
+    - "&7Click to transfer %count% pets"
+    - "&7to %player%"
+    - ""
+    - "&e⚠ Permanent."
+  batch_remove_dead_title: "&4Confirm Remove: Dead %type%s"
+  batch_remove_dead_name: "&eRemove %count% Dead Record(s)"
+  batch_remove_dead_lore:
+    - "&7Type: &f%type%"
+    - ""
+    - "&4⚠ WARNING ⚠"
+    - "&cPermanent."
+  confirm_remove_dead: "&4Confirm Removal"
+  confirm_remove_dead_lore:
+    - "&cClick to permanently remove."
+  cancel_remove_dead_lore:
+    - "&7Do not remove."
+  enabled: "&aEnabled"
+  disabled: "&cDisabled"
+  all_protected: "&aAll Protected"
+  all_unprotected: "&cAll Unprotected"
+  all_paused: "&cAll Paused"
+  all_growing: "&aAll Growing"
+  all_sitting: "&eAll Sitting"
+  all_standing: "&aAll Standing"
+  paused: "&cPaused"
+  growing: "&aGrowing"
+  sitting: "&eSitting"
+  standing: "&aStanding"
+  mixed: "&bMixed"
+  unloaded_unknown: "&7Unloaded/Unknown"
+  mode_active:
+    - ""
+    - "&2▶ &aActive"
+  mode_batch_mixed:
+    - ""
+    - "&bMixed modes in selection."
+    - "&eClick to set all to this mode."
+  mode_inactive:
+    - ""
+    - "&eLeft-Click to activate."
+  aggressive_lore_config:
+    - "&eTargeting config:"
+    - "%mob_status% &7Mobs (Shift-Left)"
+    - "%animal_status% &7Animals (Right-Click)"
+    - "%player_status% &7Players (Shift-Right)"
+  mode_passive_desc:
+    - "&7Pet will not attack."
+  mode_neutral_desc:
+    - "&7Pet defends owner and attacks"
+    - "&7owner's targets (vanilla)."
+  mode_aggressive_desc:
+    - "&7Pet proactively attacks"
+    - "&7nearby hostiles."
+  creeper_behavior_title: "&eCreeper Behavior"
+  creeper_behavior_neutral: "&aNeutral"
+  creeper_behavior_flee: "&cFlee"
+  creeper_behavior_ignore: "&8Ignore"
+  creeper_behavior_lore:
+    - "&7Current: %status%"
+    - ""
+    - "&aNeutral: &7Attack if you attack first"
+    - "&cFlee: &7Run away"
+    - "&8Ignore: &7Completely ignore"
+    - ""
+    - "&eClick to cycle."
+  creeper_behavior_cat_note:
+    - "&b(Creepers naturally flee from cats)"
+  creeper_behavior_updated:
+    - "&a✔ &b%pet%&7's creeper behavior → &e%behavior%&7."
+  store_pet_title: "&3Store Pets"
+  store_pet_item_name: "&eStore &b%name%"
+  store_pet_item_lore:
+    - "&7Type: &f%type%"
+    - ""
+    - "&eClick to store."
+  no_active_pets: "&cNo active pets to store"
+  toggle_access: "&6Public Access"
+  toggle_access_lore:
+    - "&7Current: %status%"
+    - ""
+    - "&7Public: &aAnyone can ride/interact."
+    - "&7Private: &cOwner & trusted only."
+    - ""
+    - "&eClick to toggle."
+  access_public: "&aPublic"
+  access_private: "&cPrivate (Trusted Only)"
+  manage_trusted_riders: "&aManage Trusted Riders"
+  manage_trusted_riders_lore:
+    - "&7Manage who can ride & access inventory."
+  withdraw_pet_title: "&3Withdraw Pets"
+  withdraw_pet_item_name: "&eWithdraw &b%name%"
+  withdraw_pet_item_lore:
+    - "&7Type: &f%type%"
+    - ""
+    - "&eClick to withdraw."
+  no_stored_pets: "&cNo stored pets"
+  no_players: "&cNo players online"
+  no_players_lore:
+    - "&7No one to transfer to."
+  no_types_found: "&cNo pet types found"
+  no_types_found_lore:
+    - "&7You have no pets to manage in batch."
+  cancel: "&aCancel"
+  cancel_btn: "&eCancel"
+  confirm_revival_title: "&aConfirm Revival"
+  confirm_removal_title: "&cConfirm Removal"
+  toggle_growth_name: "%color%Toggle Growth"
+  toggle_growth_lore:
+    - "&7Current: %status%"
+    - ""
+    - "&eClick to toggle"
+  toggle_growth_baby_name: "%color%Toggle Growth (Babies)"
+  toggle_growth_baby_lore:
+    - "&7Current: %status%"
+    - "&7Affects selected babies only."
+    - ""
+    - "&eClick to toggle"
+  manage_targets: "&cManage Targets"
+  set_target: "&eSet Target"
+  target_click_lore:
+    - ""
+    - "&eLeft-Click: &7Target entity in sight"
+    - "&eRight-Click: &7Type player name"
+  target_everything: "Everything"
+  target_mobs_players: "Mobs & Players"
+  target_mobs_animals: "Mobs & Animals"
+  target_players_animals: "Players & Animals"
+  target_players_only: "Players Only"
+  target_mobs_only: "Mobs Only"
+  target_animals_only: "Animals Only"
+  target_custom: "Custom"
+  adopt_fail_not_leashed: "&cTarget is not leashed by you."
+  adopt_fail_already_managed: "&cThis entity is already a managed pet."
+  adopt_success: "&aSuccessfully adopted &e%type%&a."
+  adopt_fail_generic: "&cFailed to adopt entity."
+  adoption_offer:
+    title: "&d&lAdoption Offer: &f%type%"
+    status: "&7Status: &aLeashed & Ready"
+    click_lore:
+      - ""
+      - "&eClick to adopt this"
+      - "&eentity as your pet."
+      - ""
+    uuid: "&8UUID: %uuid%..."
+  incubator:
+    title: "&d&lIncubating Happy Ghast"
+    block_not_found: "&c⚠ Block not found."
+    block_not_found_lore: "&7The block may have been broken or transformed."
+    waterlogged_yes: "&a✓ Waterlogged: &fYes"
+    waterlogged_no: "&c✗ Waterlogged: &fNo"
+    waterlogged_warn: "&e⚠ Block must be waterlogged to hatch."
+    location: "&7Location: &f%world%, %x%, %y%, %z%"
+    time_not_incubating: "&7Time: &cNot incubating"
+    add_water: "&7(Add water to start.)"
+    time_soon: "&a~1 minute remaining."
+    hatching_soon: "&7(Hatching soon...)"
+    est_time: "&eEst. time: &f~%min%m %sec%s"
+    tick_speed: "&8(randomTickSpeed: %speed%)"
+pet:
+  loading_suffix: " (Loading...)"
+  default_name_format: "%type% #%id%"
+  fallback_name_format: "%type% (%id%)"
+  unknown_name: "Unknown Pet"
+misc:
+  location_short: "x=%x%, y=%y%, z=%z%"
+  unloaded_suffix: " (Unloaded)"
+  unknown: "Unknown"
+  unknown_unloaded: "Unknown/Unloaded"
+  star_symbol: "&6★ "
+  default_pet_name: "Pet"
+  in_main_hand: "in your main hand "
